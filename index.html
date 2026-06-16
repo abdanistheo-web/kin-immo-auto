@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kin Immo Auto</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+#connexion{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#002147;
+}
+
+.formulaire{
+background:white;
+padding:30px;
+border-radius:15px;
+width:350px;
+text-align:center;
+}
+
+.formulaire h1{
+margin-bottom:20px;
+color:#002147;
+}
+
+input,select{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+background:#007bff;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+}
+
+header{
+background:#002147;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+section{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+margin-bottom:15px;
+}
+
+.principale img{
+width:100%;
+height:400px;
+object-fit:contain;
+border-radius:10px;
+}
+
+.sous-photos{
+display:flex;
+gap:10px;
+margin-top:15px;
+flex-wrap:wrap;
+}
+
+.sous-photos img{
+width:48%;
+height:200px;
+object-fit:contain;
+border-radius:10px;
+}
+
+.reserver{
+margin-top:15px;
+background:green;
+}
+
+footer{
+background:#002147;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+</style>
+
+</head>
+<body>
+
+<div id="connexion">
+
+<div class="formulaire">
+
+<h1>Kin Immo Auto</h1>
+
+<input type="text" id="nom" placeholder="Votre identité">
+
+<select id="choix">
+<option value="">Que recherchez-vous ?</option>
+<option>Maison à vendre</option>
+<option>Maison à louer</option>
+<option>Voiture à vendre</option>
+<option>Voiture à louer</option>
+</select>
+
+<button onclick="entrer()">Accéder au site</button>
+
+</div>
+
+</div>
+
+<div id="site" style="display:none;">
+
+<header>
+<h1>KIN IMMO AUTO</h1>
+<p>Vente et Location de Maisons et Voitures à Kinshasa</p>
+</header>
+
+<section>
+
+<h2>Appartement Moderne - Gombe</h2>
+
+<div class="principale">
+<img src="4 floor house elevation design.jpg" alt="Maison">
+</div>
+
+<div class="sous-photos">
+<img src="télécharger (15).jpg" alt="Chambre">
+<img src="télécharger (5).jpg" alt="Toilette">
+<img src="télécharger (11).jpg" alt="salon">
+<img src="télécharger (4).jpg" alt="cuisine">
+</div>
+
+<button class="reserver">Réserver</button>
+
+</section>
+
+<section>
+
+<h2>Villa de Luxe - Ngaliema</h2>
+
+<div class="principale">
+<img src="télécharger (2).jpg" alt="Villa">
+</div>
+
+<div class="sous-photos">
+<img src="télécharger (14).jpg" alt="Chambre">
+<img src="télécharger (6).jpg" alt="Toilette">
+<img src="Cobalt Blue Elegance_ A Minimalist Living Room Inspiration for Modern Homes.jpg" alt="salon">
+<img src="télécharger (3).jpg" alt="cuisine">
+</div>
+
+<button class="reserver">Réserver</button>
+
+</section>
+
+<section>
+    <h2>Appartement bandale</h2>
+    <div class="principale">
+        <img src="4 storey Residential Renders.jpg" alt="Appartement">
+    </div>
+
+
+    <div class="sous-photos">
+        <img src="télécharger (14).jpg" alt="Chambre">
+        <img src="télécharger (10).jpg" alt="salon">
+        <img src="télécharger (3).jpg" alt="cuisine">
+        <img src="télécharger (9).jpg" alt="douche">
+
+    </div>
+</section>
+<section>
+
+<h2>Mercedes AMG</h2>
+
+<div class="principale">
+<img src="2021 Mercedes-AMG GLE53 Coupe electrifies.jpg" alt="Voiture">
+</div>
+
+<div class="sous-photos">
+<img src="Lusso Dodici _ Interieur voiture, Voitures de luxe, Intérieur voitures de luxe.jpg" alt="interieur">
+</div>
+
+<button class="reserver">Réserver</button>
+
+</section>
+
+<footer>
+<p>© 2026 Kin Immo Auto - Kinshasa RDC</p>
+</footer>
+
+</div>
+
+<script>
+
+function entrer(){
+
+let nom=document.getElementById("nom").value;
+let choix=document.getElementById("choix").value;
+
+if(nom==""){
+alert("Veuillez saisir votre identité.");
+return;
+}
+
+if(choix==""){
+alert("Veuillez choisir ce que vous recherchez.");
+return;
+}
+
+document.getElementById("connexion").style.display="none";
+document.getElementById("site").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
